@@ -260,4 +260,6 @@ Full deployment instructions in [`docs/EKS_DEPLOYMENT_GUIDE.md`](docs/EKS_DEPLOY
 
 ## Licensing
 
-`Universal-AI-Gateway/` and `ftgo-api-gateway/`, written by Pranav Nair, are under [MIT + NO CLAUDE (MITNC-1.0)](Universal-AI-Gateway/LICENSE). This does not apply to the rest of the repository: `ftgo-monolith/` keeps the terms in its own `LICENSE.md`, and other parts remain with their authors.
+This project is under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). It excludes Anthropic, PBC, so it is not an OSI-approved open source license.
+
+Third-party material keeps its own terms: `ftgo-monolith/` (Apache 2.0, see its `LICENSE.md`) and the Maven and Gradle wrapper scripts.

@@ -256,3 +256,8 @@ Full deployment instructions in [`docs/EKS_DEPLOYMENT_GUIDE.md`](docs/EKS_DEPLOY
 | CI/CD | GitHub Actions |
 | Container Registry | Amazon ECR |
 | Cloud | AWS (ap-south-1) |
+
+
+## Licensing
+
+`Universal-AI-Gateway/` and `ftgo-api-gateway/`, written by Pranav Nair, are under [MIT + NO CLAUDE (MITNC-1.0)](Universal-AI-Gateway/LICENSE). This does not apply to the rest of the repository: `ftgo-monolith/` keeps the terms in its own `LICENSE.md`, and other parts remain with their authors.
